@@ -1,0 +1,12 @@
+langchain
+python-dotenv
+langchain_community
+PyPDF2
+beautifulsoup4
+arxiv 
+chromadb
+ollama
+transformers
+sentence-transformers
+langchain_huggingface
+faiss-cpu
